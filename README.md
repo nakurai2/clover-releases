@@ -2,7 +2,7 @@
 
 [![Видеопрезентация Клевера 0.5.0.14](presentation-cover.jpg)](https://github.com/nakurai2/clover-releases/releases/download/alpha-v0.5.0.14/Clover-presentation-FullHD.mp4)
 
-**[Обновление 0.5.0.16 и резервная инструкция](https://github.com/nakurai2/clover-releases/releases/tag/alpha-v0.5.0.16)** · **[Полный установщик 0.5.0.15 (Windows x64)](https://github.com/nakurai2/clover-releases/releases/download/alpha-v0.5.0.15/Clover-0.5.0.15-Full-Setup.exe)** · [Видеопрезентация Full HD](https://github.com/nakurai2/clover-releases/releases/download/alpha-v0.5.0.14/Clover-presentation-FullHD.mp4) · [Все релизы](https://github.com/nakurai2/clover-releases/releases)
+**[Обновление 0.5.0.16 и резервная инструкция](https://github.com/nakurai2/clover-releases/releases/tag/alpha-v0.5.0.16)** · **[Полный установщик 0.5.0.16 (Windows x64)](https://github.com/nakurai2/clover-releases/releases/download/alpha-v0.5.0.16/Clover-0.5.0.16-Full-Setup.exe)** · [Видеопрезентация Full HD](https://github.com/nakurai2/clover-releases/releases/download/alpha-v0.5.0.14/Clover-presentation-FullHD.mp4) · [Все релизы](https://github.com/nakurai2/clover-releases/releases)
 
 **Клевер** — экспериментальный браузер для Windows, который объединяет современный интерфейс, широкие возможности персонализации и инструменты для повседневной работы в интернете.
 
@@ -46,7 +46,7 @@
 
 ## Скачать и установить
 
-**Полный установщик .16 ещё загружается.** Пока для первой установки доступна .15; затем обновите её до .16 через браузер или [локальный пакет](https://github.com/nakurai2/clover-releases/releases/download/alpha-v0.5.0.16/Update.clover). [Резервная инструкция](https://github.com/nakurai2/clover-releases/releases/tag/alpha-v0.5.0.16) находится в описании релиза.
+**Полный установщик .16 доступен.** [Скачать Clover 0.5.0.16 Full Setup](https://github.com/nakurai2/clover-releases/releases/download/alpha-v0.5.0.16/Clover-0.5.0.16-Full-Setup.exe). Для уже установленного браузера доступен [локальный пакет](https://github.com/nakurai2/clover-releases/releases/download/alpha-v0.5.0.16/Update.clover) и [резервная инструкция](https://github.com/nakurai2/clover-releases/releases/tag/alpha-v0.5.0.16).
 
 1. Откройте раздел [Releases](https://github.com/nakurai2/clover-releases/releases).
 2. Скачайте полный установщик Clover Full Setup из нужного выпуска.
