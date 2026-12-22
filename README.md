@@ -2,19 +2,21 @@
 
 [![Видеопрезентация Клевера 0.5.0.14](presentation-cover.jpg)](https://github.com/nakurai2/clover-releases/releases/download/alpha-v0.5.0.14/Clover-presentation-FullHD.mp4)
 
-**[Обновление 0.5.0.18 и резервная инструкция](https://github.com/nakurai2/clover-releases/releases/tag/alpha-v0.5.0.18)** · **[Полный установщик 0.5.0.18 (Windows x64)](https://github.com/nakurai2/clover-releases/releases/download/alpha-v0.5.0.18/Clover-0.5.0.18-Full-Setup.exe)** · [Видеопрезентация Full HD](https://github.com/nakurai2/clover-releases/releases/download/alpha-v0.5.0.14/Clover-presentation-FullHD.mp4) · [Все релизы](https://github.com/nakurai2/clover-releases/releases)
+**[Обновление 0.5.0.19 и резервная инструкция](https://github.com/nakurai2/clover-releases/releases/tag/alpha-v0.5.0.19)** · **[Полный установщик 0.5.0.19 (Windows x64)](https://github.com/nakurai2/clover-releases/releases/download/alpha-v0.5.0.19/Clover-0.5.0.19-Full-Setup.exe)** · [Видеопрезентация Full HD](https://github.com/nakurai2/clover-releases/releases/download/alpha-v0.5.0.14/Clover-presentation-FullHD.mp4) · [Все релизы](https://github.com/nakurai2/clover-releases/releases)
 
 **Клевер** — экспериментальный браузер для Windows, который объединяет современный интерфейс, широкие возможности персонализации и инструменты для повседневной работы в интернете.
 
 Главная идея проекта — создать браузер, который можно настроить под себя: от расположения вкладок и оформления интерфейса до управления страницами с помощью локального ИИ.
 
-> **Статус проекта: Alpha (0.5.0.18).**
+> **Статус проекта: Alpha (0.5.0.19).**
 >
 > Клевер находится на ранней стадии активной разработки. Это не финальная версия: браузер ещё требует большого количества исправлений, доработок интерфейса, оптимизации и проверки безопасности. Некоторые функции могут работать нестабильно или иметь ограничения. Сборка предназначена для ознакомления и тестирования.
 
 ## Основные возможности
 
 ### Интерфейс и персонализация
+- Liquid Glass — независимый режим цветного стекла с любой темой, регулируемая плотность 10–88%, прозрачные панели, меню, островок и виджеты.
+- Девять вариаций виджетов; настройки главной страницы, часов, обоев и виджетов объединены во «Внешнем виде». Поиск по настройкам с быстрым переходом к функции.
 - Боковая панель и окна настроек: все внутренние разделы в одной вкладке, компактное меню, управляемое окно без стандартной полосы, островок по центру.
 - Настраиваемые виджеты новой вкладки: погода (ручной выбор города, Open-Meteo / GeoNames, CC BY 4.0), календарь, заметки.
 - 15 встроенных тем, светлый, тёмный и системный режимы.
@@ -49,7 +51,7 @@
 
 ## Скачать и установить
 
-**Полный установщик .18 доступен.** [Скачать Clover 0.5.0.18 Full Setup](https://github.com/nakurai2/clover-releases/releases/download/alpha-v0.5.0.18/Clover-0.5.0.18-Full-Setup.exe). Для уже установленного браузера доступен [локальный пакет](https://github.com/nakurai2/clover-releases/releases/download/alpha-v0.5.0.18/Update.clover) и [резервная инструкция](https://github.com/nakurai2/clover-releases/releases/tag/alpha-v0.5.0.18).
+**Полный установщик .19 доступен.** [Скачать Clover 0.5.0.19 Full Setup](https://github.com/nakurai2/clover-releases/releases/download/alpha-v0.5.0.19/Clover-0.5.0.19-Full-Setup.exe). Для уже установленного браузера доступен [локальный пакет](https://github.com/nakurai2/clover-releases/releases/download/alpha-v0.5.0.19/Update.clover) и [резервная инструкция](https://github.com/nakurai2/clover-releases/releases/tag/alpha-v0.5.0.19).
 
 1. Откройте раздел [Releases](https://github.com/nakurai2/clover-releases/releases).
 2. Скачайте полный установщик Clover Full Setup из нужного выпуска.
