@@ -11,7 +11,9 @@
   <a href="https://github.com/nakurai2/clover-releases/releases">Все релизы</a>
 </p>
 
-![Главная страница Santo](santo-home.png)
+[![Видеопрезентация Santo 0.6.0.0](presentation-cover.jpg)](https://github.com/nakurai2/clover-releases/releases/download/alpha-v0.6.0.0/Santo-presentation-FullHD.mp4)
+
+**[Смотреть видеопрезентацию Full HD](https://github.com/nakurai2/clover-releases/releases/download/alpha-v0.6.0.0/Santo-presentation-FullHD.mp4)** (34 секунды).
 
 **Santo** — экспериментальный браузер для Windows, ранее известный как Clover. Это тот же проект с новым названием, логотипом и визуальной идентичностью. Идея браузера — дать пользователю больше возможностей настроить рабочее пространство, оформление, вкладки и встроенные инструменты под себя.
 
